@@ -23,6 +23,7 @@ const router = new Router({
     {
       path: '/',
       component: AuthLayout,
+      redirect: '/login',
       children: [
         { path: 'login', name: 'login', component: Login, meta: { public: true } },
         { path: 'register', name: 'register', component: Register, meta: { public: true } },

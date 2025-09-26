@@ -43,8 +43,7 @@ export default {
       this.$refs.loginForm.validate(valid => {
         if (valid) {
           this.$message.success('Login successful')
-          // TODO: 调用后端 API
-          this.$router.push('/')
+          this.$router.push('/dashboard')
         }
       })
     }
